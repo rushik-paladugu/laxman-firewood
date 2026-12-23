@@ -1,0 +1,45 @@
+# Supabase local/project configuration reference.
+# After creating the project, set Auth Site URL and Redirect URLs in the
+# Supabase dashboard for the real Vercel production/preview URLs.
+project_id = "laxman-firewood"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[auth]
+enabled = true
+site_url = "http://localhost:5173"
+additional_redirect_urls = [
+  "http://localhost:5173/**",
+  "http://localhost:4173/**",
+  "https://YOUR-PROJECT.vercel.app/**",
+  "https://*-YOUR-TEAM.vercel.app/**",
+  "https://laxmanfirewood.in/**",
+  "in.laxmanfirewood.app://**"
+]
+enable_signup = false
+minimum_password_length = 10
+
+[auth.email]
+enable_signup = false
+double_confirm_changes = true
+enable_confirmations = true
+
+[functions.place-order]
+verify_jwt = false
+
+[functions.track-order]
+verify_jwt = false
+
+[functions.request-data-deletion]
+verify_jwt = false
+
+[functions.notify-new-order]
+verify_jwt = false
+
+[functions.owner-pin]
+verify_jwt = true

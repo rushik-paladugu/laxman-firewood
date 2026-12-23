@@ -1,0 +1,31 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.playwright-browsers/
+qa-screenshots/
+*.log
+.DS_Store
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+ios/App/Pods/
+ios/App/build/
+ios/DerivedData/
+supabase/.temp/
+# Secrets and signing
+*.keystore
+*.jks
+key.properties
+google-services.json
+GoogleService-Info.plist
+*.p8
+*.mobileprovision
+
+# Local QA / generated
+qa-screenshots/
+.playwright-browsers/
+
+*.tsbuildinfo

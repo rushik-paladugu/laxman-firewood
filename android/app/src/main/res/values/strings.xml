@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Laxman Firewood</string>
+    <string name="title_activity_main">Laxman Firewood</string>
+    <string name="package_name">in.laxmanfirewood.app</string>
+    <string name="custom_url_scheme">in.laxmanfirewood.app</string>
+</resources>

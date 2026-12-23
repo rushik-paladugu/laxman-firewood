@@ -1,0 +1,54 @@
+{
+  "dependencies": {
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/browser": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/push-notifications": "^9.0.3",
+    "@capacitor/splash-screen": "^9.0.3",
+    "@capacitor/status-bar": "^9.0.3",
+    "@supabase/supabase-js": "^2.121.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "description": "Laxman Firewood responsive website, PWA, Android and iOS app sharing one Supabase backend.",
+  "devDependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/cli": "^9.2.1",
+    "@capacitor/ios": "^9.2.1",
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.15.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.77.0",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "name": "laxman-firewood",
+  "private": true,
+  "scripts": {
+    "assets": "python3 scripts/generate-assets.py",
+    "build": "tsc -b && vite build",
+    "cap:android": "npm run build && cap sync android && cap open android",
+    "cap:ios": "npm run build && cap sync ios && cap open ios",
+    "cap:sync": "npm run build && cap sync",
+    "dev": "vite --host 0.0.0.0",
+    "lint": "eslint .",
+    "preview": "vite preview --host 0.0.0.0",
+    "qa:responsive": "npm run build && PLAYWRIGHT_BROWSERS_PATH=.playwright-browsers node scripts/responsive-qa.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc -b --pretty false",
+    "qa:install": "PLAYWRIGHT_BROWSERS_PATH=.playwright-browsers npx playwright install chromium"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
