@@ -4,7 +4,7 @@
 insert into public.profiles(id, role, display_name)
 select id, 'owner', 'Laxman Firewood Owner'
 from auth.users
-where email = 'OWNER_EMAIL_TO_REPLACE@example.com'
+where email = 'rushikpaladugu@gmail.com'
 on conflict (id) do update
 set role = 'owner', display_name = excluded.display_name;
 
@@ -12,4 +12,4 @@ set role = 'owner', display_name = excluded.display_name;
 select p.role, u.email
 from public.profiles p
 join auth.users u on u.id = p.id
-where u.email = 'OWNER_EMAIL_TO_REPLACE@example.com';
+where u.email = 'rushikpaladugu@gmail.com';
