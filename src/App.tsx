@@ -5,6 +5,7 @@ import { initializeNative, installAndroidBackButton } from './lib/native';
 import { installNativePushListeners } from './lib/notifications';
 import { loadPublicData, lockOwnerDashboard } from './lib/repository';
 import { isOwnerUnlocked, subscribeOwnerLock } from './lib/ownerLock';
+import { isSupabaseConfigured } from './lib/supabase';
 import { navigate, scrollToSection, useRoute } from './lib/routing';
 import type { BusinessSettings, Product } from './lib/types';
 import {
@@ -28,7 +29,7 @@ export default function App() {
   const route = useRoute();
   const [settings, setSettings] = useState<BusinessSettings>(DEFAULT_SETTINGS);
   const [products, setProducts] = useState<Product[]>(DEFAULT_PRODUCTS);
-  const [mode, setMode] = useState<'supabase' | 'demo'>('demo');
+  const [mode, setMode] = useState<'supabase' | 'demo'>(isSupabaseConfigured ? 'supabase' : 'demo');
   const [loadError, setLoadError] = useState('');
   const [installPrompt, setInstallPrompt] = useState<BeforeInstallPromptEvent | null>(null);
   const [ownerUnlocked, setOwnerUnlocked] = useState(isOwnerUnlocked());
