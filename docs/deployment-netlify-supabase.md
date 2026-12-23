@@ -29,7 +29,7 @@ In **Site configuration → Environment variables**, add:
 ```text
 VITE_SUPABASE_URL=https://slmtulymfhmmmjoteaym.supabase.co
 VITE_SUPABASE_ANON_KEY=<Supabase publishable or anon key>
-VITE_PUBLIC_SITE_URL=https://YOUR-SITE.netlify.app
+VITE_PUBLIC_SITE_URL=https://laxman-firewood.netlify.app
 VITE_APP_VERSION=1.0.0
 ```
 
@@ -47,7 +47,7 @@ After Netlify gives the production URL, for example
 1. Supabase → **Authentication → URL Configuration**
    - Site URL: the Netlify production URL
    - Redirect URLs:
-     - `https://YOUR-SITE.netlify.app/**`
+     - `https://laxman-firewood.netlify.app/**`
      - `http://localhost:5173/**`
      - `http://localhost:4173/**`
      - `in.laxmanfirewood.app://**`
@@ -55,7 +55,7 @@ After Netlify gives the production URL, for example
    - Keep email login enabled for the owner.
    - Disable public sign-up after creating the owner user.
 3. Supabase → **Edge Functions → Secrets**
-   - `ALLOWED_ORIGINS=https://YOUR-SITE.netlify.app`
+   - `ALLOWED_ORIGINS=https://laxman-firewood.netlify.app`
    - `NOTIFY_WEBHOOK_SECRET=<long random private value>`
 
 ## 5. Test

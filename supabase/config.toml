@@ -16,7 +16,7 @@ site_url = "http://localhost:5173"
 additional_redirect_urls = [
   "http://localhost:5173/**",
   "http://localhost:4173/**",
-  "https://YOUR-SITE.netlify.app/**",
+  "https://laxman-firewood.netlify.app/**",
   "https://laxmanfirewood.in/**",
   "in.laxmanfirewood.app://**"
 ]
