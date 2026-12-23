@@ -585,7 +585,7 @@ export function DeleteAccountPage({ settings }: { settings: BusinessSettings }) 
 
 export function OwnerLoginPage({ mode }: { mode: 'supabase' | 'demo' }) {
   const [stage, setStage] = useState<'loading' | 'auth' | 'pin' | 'setup'>('loading');
-  const [email, setEmail] = useState(mode === 'demo' ? 'owner@laxmanfirewood.in' : 'rushikpaladugu@gmail.com');
+  const [email, setEmail] = useState(mode === 'demo' ? 'owner@laxmanfirewood.in' : '');
   const [password, setPassword] = useState('');
   const [pin, setPin] = useState('');
   const [newPin, setNewPin] = useState('');
