@@ -1,6 +1,6 @@
 import { createClient } from 'jsr:@supabase/supabase-js@2';
 
-const allowedOrigins = (Deno.env.get('ALLOWED_ORIGINS') ?? '')
+const allowedOrigins = (Deno.env.get('ALLOWED_ORIGINS') ?? 'https://laxman-firewood.netlify.app')
   .split(',')
   .map((value) => value.trim())
   .filter(Boolean);
